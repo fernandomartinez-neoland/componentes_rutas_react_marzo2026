@@ -5,6 +5,7 @@ import { createBrowserRouter, RouterProvider } from "react-router";
 import App from "./App.tsx";
 import Contact from "./components/contact/Contact";
 import Hijo from "./components/hijo/Hijo.tsx";
+import './index.css'
 
 const rutas = createBrowserRouter([
   {
