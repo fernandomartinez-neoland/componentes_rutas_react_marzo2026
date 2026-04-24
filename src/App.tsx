@@ -7,6 +7,9 @@ function App() {
   const titulo = "fernando";
   return (
     <>
+    <nav>
+      
+    </nav>
       <h1>Titulo</h1>
       <Form nombre={titulo} />
       <button>Enviar</button>

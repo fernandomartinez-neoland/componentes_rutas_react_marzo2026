@@ -1,10 +1,20 @@
-import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
+import { StrictMode } from "react";
+import { createRoot } from "react-dom/client";
+import { createBrowserRouter, RouterProvider } from "react-router";
 
-import App from './App.tsx'
+import App from "./App.tsx";
 
-createRoot(document.getElementById('root')!).render(
+const rutas= createBrowserRouter([
+  {
+    path:'/',
+    Component:App,
+    children:[]
+  }
+])
+
+createRoot(document.getElementById("root")!).render(
+  
   <StrictMode>
-    <App />
+    <RouterProvider router={rutas} />
   </StrictMode>,
-)
+);
