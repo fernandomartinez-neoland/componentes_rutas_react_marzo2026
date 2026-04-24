@@ -1,13 +1,18 @@
 import { useState } from "react";
-import Form from "./components/forms/form";
+import Form from "./components/forms/Form";
+import Hermano from "./components/hermano/Hermano";
 
 function App() {
-  const titulo="fernando"
+  const [numero, setNumero] = useState<number>(0);
+  const titulo = "fernando";
   return (
     <>
-    <h1>Titulo</h1>
-      <Form  nombre={titulo}/>
+      <h1>Titulo</h1>
+      <Form nombre={titulo} />
       <button>Enviar</button>
+      <h1>contador: {numero}</h1>
+      <Hermano numeros={numero} titulo={titulo} setNumero={setNumero} />
+
     </>
   );
 }
